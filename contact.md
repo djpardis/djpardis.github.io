@@ -138,6 +138,52 @@ description: Get in touch for collaborations, writing, research, speaking, or co
   var message = form.querySelector("#contact-message");
   var isLocalPreview = /^(localhost|127\.0\.0\.1|0\.0\.0\.0)$/.test(window.location.hostname);
   var endpoint = isLocalPreview ? "http://localhost:8787/submit/contact" : form.action;
+  var challengeUrl = endpoint.replace(/\/submit\/([^/]+)$/, "/challenge/$1");
+
+  function hasZeroBits(bytes, bits) {
+    var rem = bits;
+    for (var i = 0; i < bytes.length && rem > 0; i++) {
+      if (rem >= 8) {
+        if (bytes[i] !== 0) return false;
+        rem -= 8;
+      } else {
+        return (bytes[i] >> (8 - rem)) === 0;
+      }
+    }
+    return rem <= 0;
+  }
+
+  async function solveStamp(url) {
+    if (!url || !window.crypto || !window.crypto.subtle) return null;
+    var res = await fetch(url, {
+      method: "GET",
+      headers: { accept: "application/json" },
+      credentials: "omit",
+      mode: "cors"
+    });
+    if (!res.ok) return null;
+    var chal = await res.json().catch(function () { return null; });
+    if (!chal || !chal.required || !chal.salt || !(chal.difficulty > 0)) return null;
+    var enc = new TextEncoder();
+    for (var base = 0; ; base += 64) {
+      var jobs = [];
+      for (var i = 0; i < 64; i++) {
+        jobs.push(crypto.subtle.digest("SHA-256", enc.encode(chal.salt + ":" + (base + i))));
+      }
+      var digests = await Promise.all(jobs);
+      for (var j = 0; j < 64; j++) {
+        if (hasZeroBits(new Uint8Array(digests[j]), chal.difficulty)) {
+          return {
+            salt: chal.salt,
+            difficulty: chal.difficulty,
+            expires_at: chal.expires_at,
+            signature: chal.signature,
+            nonce: base + j
+          };
+        }
+      }
+    }
+  }
 
   if (message) {
     message.addEventListener("keydown", function (e) {
@@ -154,7 +200,12 @@ description: Get in touch for collaborations, writing, research, speaking, or co
     if (status) status.textContent = "Sending\u2026";
     if (button) button.disabled = true;
 
-    fetch(endpoint, { method: "POST", body: new FormData(form) })
+    var data = new FormData(form);
+    (challengeUrl !== endpoint ? solveStamp(challengeUrl) : Promise.resolve(null))
+      .then(function (challenge) {
+        if (challenge) data.set("challenge", JSON.stringify(challenge));
+        return fetch(endpoint, { method: "POST", body: data });
+      })
       .then(function (r) {
         return r.json().catch(function () { return {}; }).then(function (b) {
           return { status: r.status, body: b };
