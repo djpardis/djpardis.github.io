@@ -4,6 +4,8 @@ name: Build and deploy to Pages
 on:
   push:
     branches: [master]
+  schedule:
+    - cron: "0 14 * * *"
   workflow_dispatch:
 permissions:
   contents: read
@@ -31,6 +33,10 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
+      - name: Sync GitHub pinned repos
+        run: python3 scripts/sync_github_pins.py --allow-fallback
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Build with Jekyll
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:

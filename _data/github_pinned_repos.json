@@ -1,5 +1,12 @@
 [
   {
+    "name": "trailmix",
+    "url": "https://github.com/djpardis/trailmix",
+    "image": "/files/pics/pages/github/trailmix.png",
+    "language": "Rust",
+    "source_image": "https://opengraph.githubassets.com/e844180f18bd444f817cd7cca6c192a8ac6cf81f4e66b574c7820af16bc25642/djpardis/trailmix"
+  },
+  {
     "name": "stamp",
     "url": "https://github.com/djpardis/stamp",
     "image": "/files/pics/pages/github/stamp.png",
@@ -7,25 +14,18 @@
     "source_image": "https://opengraph.githubassets.com/6f981eb81742b1ddabbb30732722d6ab0fca2b5563307e22ee6c8e63720036ae/djpardis/stamp"
   },
   {
-    "name": "trailmix",
-    "url": "https://github.com/djpardis/trailmix",
-    "image": "/files/pics/pages/github/trailmix.png",
-    "language": "Rust",
-    "source_image": "https://opengraph.githubassets.com/89c0379a1cf4484cfb2cf828699a81455647bc87c90fb7877e50d7c61a54056b/djpardis/trailmix"
-  },
-  {
     "name": "newsletter",
     "url": "https://github.com/djpardis/newsletter",
     "image": "/files/pics/pages/github/newsletter.png",
     "language": "TypeScript",
-    "source_image": "https://opengraph.githubassets.com/40368fae1354f4cc735206c85490c5cb782854edd2254765bd0b27aae0689c70/djpardis/newsletter"
+    "source_image": "https://opengraph.githubassets.com/3ddb3d1e227853f2cf37fae4639f4fc7ee1d0a5225d24c22ff0bb51d91a2fcbe/djpardis/newsletter"
   },
   {
     "name": "form",
     "url": "https://github.com/djpardis/form",
     "image": "/files/pics/pages/github/form.png",
     "language": "TypeScript",
-    "source_image": "https://opengraph.githubassets.com/f916b42baf2df244b5669359bc71e31e936f39dfa6c633ee1ebee8bc3ccd2a18/djpardis/form"
+    "source_image": "https://opengraph.githubassets.com/223dbcb68bd1937133395ed787cdc7649d9ed14442fb94f9c690b78475175ed5/djpardis/form"
   },
   {
     "name": "mcp-code-qna",
