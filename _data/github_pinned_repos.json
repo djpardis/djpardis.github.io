@@ -1,5 +1,12 @@
 [
   {
+    "name": "stamp",
+    "url": "https://github.com/djpardis/stamp",
+    "image": "/files/pics/pages/github/stamp.png",
+    "language": "JavaScript",
+    "source_image": "https://opengraph.githubassets.com/6f981eb81742b1ddabbb30732722d6ab0fca2b5563307e22ee6c8e63720036ae/djpardis/stamp"
+  },
+  {
     "name": "trailmix",
     "url": "https://github.com/djpardis/trailmix",
     "image": "/files/pics/pages/github/trailmix.png",
