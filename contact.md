@@ -173,17 +173,36 @@ description: Get in touch for collaborations, writing, research, speaking, or co
       var digests = await Promise.all(jobs);
       for (var j = 0; j < 64; j++) {
         if (hasZeroBits(new Uint8Array(digests[j]), chal.difficulty)) {
-          return {
+          var sol = {
             salt: chal.salt,
             difficulty: chal.difficulty,
             expires_at: chal.expires_at,
             signature: chal.signature,
             nonce: base + j
           };
+          if (typeof chal.issued_at === "number") sol.issued_at = chal.issued_at;
+          return sol;
         }
       }
     }
   }
+
+  var challengePromise = null;
+  var interaction = { keydowns: 0, pastes: 0, focused: new Set() };
+
+  function ensureChallenge() {
+    if (!challengePromise && challengeUrl !== endpoint) {
+      challengePromise = solveStamp(challengeUrl).catch(function () { return null; });
+    }
+    return challengePromise;
+  }
+
+  form.addEventListener("focusin", function (ev) {
+    if (ev.target && ev.target.name) interaction.focused.add(ev.target.name);
+    ensureChallenge();
+  });
+  form.addEventListener("keydown", function () { interaction.keydowns += 1; });
+  form.addEventListener("paste", function () { interaction.pastes += 1; });
 
   if (message) {
     message.addEventListener("keydown", function (e) {
@@ -201,8 +220,22 @@ description: Get in touch for collaborations, writing, research, speaking, or co
     if (button) button.disabled = true;
 
     var data = new FormData(form);
-    (challengeUrl !== endpoint ? solveStamp(challengeUrl) : Promise.resolve(null))
+    data.set("interaction", JSON.stringify({
+      keydowns: interaction.keydowns,
+      pastes: interaction.pastes,
+      focusedFields: interaction.focused.size
+    }));
+
+    (challengeUrl !== endpoint ? ensureChallenge() : Promise.resolve(null))
       .then(function (challenge) {
+        if (challenge && challenge.expires_at <= Date.now() + 5000) {
+          challengePromise = null;
+          return ensureChallenge();
+        }
+        return challenge;
+      })
+      .then(function (challenge) {
+        challengePromise = null;
         if (challenge) data.set("challenge", JSON.stringify(challenge));
         return fetch(endpoint, { method: "POST", body: data });
       })
@@ -214,6 +247,9 @@ description: Get in touch for collaborations, writing, research, speaking, or co
       .then(function (r) {
         if (r.body.ok) {
           form.reset();
+          interaction.keydowns = 0;
+          interaction.pastes = 0;
+          interaction.focused.clear();
           if (status) status.textContent = "Thank you, your message was sent.";
         } else {
           if (status) status.textContent = r.body.error || "Something went wrong. Please try again.";
