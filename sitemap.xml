@@ -15,9 +15,19 @@ layout: null
   </url>
   {% endif %}
 {% endfor %}
-<!-- CORE SECTION PAGES - all listing pages are noindex; only homepage and individual posts are indexed -->
+<!-- CORE SECTION PAGES - primary nav targets for Google sitelinks -->
+{% for page in site.pages %}
+  {% if page.url == '/blog/' or page.url == '/research/' or page.url == '/contact/' %}
+  <url>
+    <loc>{{ site.url }}{{ page.url }}</loc>
+    <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  {% endif %}
+{% endfor %}
 
-<!-- BLOG POSTS AFTER BLOG PAGE REPLACED -->
+<!-- BLOG POSTS -->
 {% for post in site.posts %}
   <url>
     <loc>{{ site.url }}{{ post.url }}</loc>
@@ -26,9 +36,9 @@ layout: null
     <priority>0.65</priority>
   </url>
 {% endfor %}
-<!-- SUB-PAGES EXCLUDE -->
+<!-- OTHER SUB-PAGES -->
 {% for page in site.pages %}
-  {% unless page.url == '/' or page.url contains '.xml' or page.url contains 'assets' or page.url contains '404' or page.sitemap == false %}
+  {% unless page.url == '/' or page.url == '/blog/' or page.url == '/research/' or page.url == '/contact/' or page.url contains '.xml' or page.url contains 'assets' or page.url contains '404' or page.sitemap == false %}
   <url>
     <loc>{{ site.url }}{{ page.url }}</loc>
     <lastmod>{{ site.time | date_to_xmlschema }}</lastmod>

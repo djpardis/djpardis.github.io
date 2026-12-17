@@ -3,10 +3,8 @@ layout: page
 title: Research
 description: Research. Talks, panels, podcasts, and academic work by Pardis Noorzad on data science, team management, and data transfer.
 keywords: data science, team management, data transfer, talks, panels, podcasts, academic papers, pardis noorzad, general folders
-canonical_url: https://djpardis.com/research
+canonical_url: https://djpardis.com/research/
 permalink: /research/
-robots: noindex, follow
-sitemap: false
 ---
 
 <div class="image-row research-hero-images">

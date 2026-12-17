@@ -172,14 +172,15 @@
   </script>
   {% endif %}
 
-  <!-- Website navigation schema for better sitelinks -->
+  {% if page.url == '/' %}
+  <!-- WebSite schema (homepage only, per Google Site Name guidance) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "@id": "{{ site.url }}/#website",
     "name": "{{ site.title }}",
-    "alternateName": ["Pardis Noorzad", "Pardis"],
+    "alternateName": "djpardis.com",
     "url": "{{ site.url }}/",
     "description": "{{ site.description }}",
     "publisher": {
@@ -205,6 +206,19 @@
     "sameAs": {{ site.social.links | jsonify }}
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "itemListElement": [
+      { "@type": "SiteNavigationElement", "position": 1, "name": "About", "url": "{{ site.url }}/" },
+      { "@type": "SiteNavigationElement", "position": 2, "name": "Blog", "url": "{{ site.url }}/blog/" },
+      { "@type": "SiteNavigationElement", "position": 3, "name": "Research", "url": "{{ site.url }}/research/" },
+      { "@type": "SiteNavigationElement", "position": 4, "name": "Contact", "url": "{{ site.url }}/contact/" }
+    ]
+  }
+  </script>
+  {% endif %}
 
   {% if page.math %}
   <!-- MathJax for LaTeX rendering (only on posts with math: true) -->

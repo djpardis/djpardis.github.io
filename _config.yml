@@ -12,8 +12,8 @@ lang:                'en-US'
 
 pages_list:
   About: '/'
-  Blog: '/blog'
-  Research: '/research'
+  Blog: '/blog/'
+  Research: '/research/'
 
 # Collections for better organization
 collections:
