@@ -1478,6 +1478,28 @@ p:has(+ .collapsible-section) {
   margin-bottom: 0;
 }
 
+.page .nested-bullets ul ul {
+  list-style: disc outside;
+  margin-top: 0.25rem;
+  padding-left: 1.25rem;
+}
+
+.page .nested-bullets ul ul li {
+  margin-bottom: 0.25em;
+}
+
+.page .nested-bullets ul ul li:last-child {
+  margin-bottom: 0;
+}
+
+.page .nested-bullets ul ul li::before {
+  content: none;
+}
+
+.page .nested-bullets > ul > li > p {
+  margin-bottom: 0;
+}
+
 .collapsible-section summary {
   cursor: pointer;
   list-style: none;

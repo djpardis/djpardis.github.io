@@ -85,34 +85,49 @@ canonical_url: https://djpardis.com/
 
 </details>
 
-<details class="collapsible-section" markdown="1">
-<summary><h3>Career highlights</h3></summary>
+<details class="collapsible-section nested-bullets" markdown="1">
+<summary id="career-highlights"><h3>Career highlights</h3></summary>
 
-- **Chief Data Officer** at [Carbon Health](https://carbonhealth.com){:target="_blank"} <br>
-Established the [data team](https://www.linkedin.com/posts/carbon-health_meet-pardis-noorzad-head-of-data-science-activity-6649426702302871552-DnLa/){:target="_blank"} and set up [company-wide data infra](https://www.youtube.com/watch?v=CQHwLWMQFDk){:target="_blank"} for healthcare 
+- **Chief Data Officer** at [Carbon Health](https://carbonhealth.com){:target="_blank"}
+  - Built the [data team](https://www.linkedin.com/posts/carbon-health_meet-pardis-noorzad-head-of-data-science-activity-6649426702302871552-DnLa/){:target="_blank"} of data and AI experts
+  - Architected the company-wide data platform from 0 to 2,500 employees
+  - Shipped explainable clinical decision support in the doctor app, presented at [AI Summit](https://www.youtube.com/watch?v=CQHwLWMQFDk){:target="_blank"}
 
-- **Data Science Manager** at [Twitter](https://twitter.com){:target="_blank"} <br>
-Established the [PDS](https://medium.com/@djpardis/models-for-integrating-data-science-teams-within-organizations-7c5afa032ebd){:target="_blank"} team; shipped major fixes to Search, Trends, and Recommendations; won [#Hackweek](https://x.com/jadeloyzaga/status/1142237141495189504){:target="_blank"} and [#TweetTank](https://x.com/djpardis/status/1089036783050842113){:target="_blank"} company-wide competitions 
+- **Data Science Manager** at [Twitter](https://twitter.com){:target="_blank"}
+  - Built a [Product Data Science](https://medium.com/@djpardis/models-for-integrating-data-science-teams-within-organizations-7c5afa032ebd){:target="_blank"} team across SF and NYC
+  - Shipped features and A/B tests across Search, Trends, Recommendations, and Notifications
+  - Won company-wide [#Hackweek](https://x.com/jadeloyzaga/status/1142237141495189504){:target="_blank"} and [#TweetTank](https://x.com/djpardis/status/1089036783050842113){:target="_blank"}
 
-- **ML Engineer** at [Paytm](https://paytm.com){:target="_blank"}<br>
-Shipped the first fully autonomous fraud detection system scaling to 100M+ users
+- **ML Engineer** at [Paytm](https://paytm.com){:target="_blank"}
+  - Shipped the first autonomous fraud detection system for 100M+ users
+  - Built an automated feature factory with auto-tuned thresholds
+  - Led Hive-to-Spark migration in Databricks on AWS
 
-- **Data Scientist** at [Rubikloud](https://www.linkedin.com/company/rubikloud-technologies/){:target="_blank"} <br>
-Shipped the flagship promotion optimization system, among other AI products
+- **Data Scientist** at [Rubikloud](https://www.linkedin.com/company/rubikloud-technologies/){:target="_blank"}
+  - Joined at pre-seed as the first data and engineering hire
+  - Shipped promotion optimization for multi-channel retailers
+  - Built anomaly detection, trend detection, and recommendation systems
 
 </details>
 
-<details class="collapsible-section" markdown="1">
-<summary><h3>Academic background</h3></summary>
+<details class="collapsible-section nested-bullets" markdown="1">
+<summary id="academic-background"><h3>Academic background</h3></summary>
 
-- **Applied Mathematics** — [Ryerson University (MSc)](https://www.torontomu.ca/graphs-group/join-us/){:target="_blank"}   
-<!-- Research: [Random graph models of online social networks](/files/slides/modeling_the_facebook_social_network.pdf){:target="_blank"} -->
+- **MSc in Applied Mathematics** at [Ryerson University](https://www.torontomu.ca/graphs-group/join-us/){:target="_blank"}
+  - Evaluated [random graph models of social networks](/files/slides/modeling_the_facebook_social_network.pdf){:target="_blank"} on Facebook100 using graphlet counts
+  - Taught discrete math, automata theory, linear algebra, and calculus as a TA
 
-- **Artificial Intelligence (AI)** — [Amirkabir University of Technology (MSc)](http://aut.ac.ir/){:target="_blank"}  
-<!-- Research: [Classification in high-dimensional problems](/files/papers/Noorzad2012b.pdf){:target="_blank"} and [music genre recognition](/files/papers/SturmNoorzad2012.pdf){:target="_blank"} -->
+- **MSc in Artificial Intelligence** at [Amirkabir University of Technology](http://aut.ac.ir/){:target="_blank"}
+  - Developed [sparse regression methods for high-dimensional classification](/files/slides/defense_slides.pdf){:target="_blank"}
+  - Co-developed [SPARROW](/files/papers/Noorzad2012a.pdf){:target="_blank"} for nonparametric local regression using sparse approximation
+  - Evaluated sparse representation classifiers for [music genre recognition](/files/papers/SturmNoorzad2012.pdf){:target="_blank"} with Aalborg University
+  - Researched large-scale image classification at Sharif and IPM
 
-- **Software Engineering** — [University of Tehran (BSc)](http://ece.ut.ac.ir/en){:target="_blank"}  
-<!-- Research: [Transfer learning in RL](https://www.ipm.ac.ir/personalinfo.jsp?PeopleCode=IP0000028){:target="_blank"} and [automatic verification of composed web services](https://www.es.mdu.se/staff/342-Marjan_Sirjani){:target="_blank"} -->
+- **BSc in Software Engineering** at [University of Tehran](http://ece.ut.ac.ir/en){:target="_blank"}
+  - Studied proof theory and automated theorem proving at a summer school at [CMU's Department of Philosophy](https://www.cmu.edu/dietrich/philosophy/){:target="_blank"}
+  - Researched automatic verification of composed web services using constraint automata
+  - Researched transfer learning in RL
+  - Taught data structures and algorithms as a TA
 
 </details>
 
