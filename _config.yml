@@ -4,7 +4,7 @@
 # Setup
 title:               "Pardis Noorzad"
 tagline:             'Data Science & Technology Leadership'
-description:         'Pardis Noorzad is an engineer and researcher. She is the founder of General Folders.'
+description:         'Pardis Noorzad is an engineer and researcher. She is the founder of General Folders and creator of Cueport (by Cue Labs Inc.).'
 baseurl:             ""
 url:                 "https://djpardis.com"
 logo:                "/public/favicon/favicon.svg"
@@ -40,7 +40,6 @@ social:
     - https://medium.com/@djpardis
 
 # SEO
-lang: en_US
 
 # Google Search Console verification
 # Add your Google Search Console verification code here

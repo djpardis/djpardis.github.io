@@ -1,0 +1,41 @@
+---
+permalink: /llms.txt
+layout: null
+sitemap: false
+---
+# Pardis Noorzad
+
+> Pardis Noorzad is an engineer and researcher. She is the founder of General Folders and creator of Cueport (by Cue Labs Inc.).
+
+## Current work
+
+- [Cueport](https://usecueport.com): Local-first music prep and playback app for Mac, iPhone, and iPad, published by [Cue Labs Inc.](https://cuelabs.ca). Links Serato libraries or local audio folders via Cueport Direct (beta) and transfers original files over local Wi-Fi or AWDL without cloud uploads. Companion app on the [App Store](https://apps.apple.com/app/cueport/id6786568500).
+- [trail mix](https://trailmix.tools): Open-source Rust toolkit for local tempo, key, beat, and waveform analysis ([GitHub](https://github.com/djpardis/trailmix)).
+- [General Folders](https://generalfolders.com): Techstars-backed company building an identity- and policy-aware transport layer for B2B data transfer.
+
+## Career highlights
+
+- Chief Data Officer at Carbon Health: built the data team and company-wide data platform.
+- Data Science Manager at Twitter: built a Product Data Science team across Search, Trends, Recommendations, and Notifications.
+- ML Engineer at Paytm: shipped an autonomous fraud detection system for 100M+ users.
+- Data Scientist at Rubikloud: built promotion optimization, anomaly detection, and recommendation systems.
+
+## Academic background
+
+- MSc in Applied Mathematics, Ryerson University (now Toronto Metropolitan University).
+- MSc in Artificial Intelligence, Amirkabir University of Technology.
+- BSc in Software Engineering, University of Tehran.
+
+## Pages
+
+- [About](https://djpardis.com/): Bio, current work, career highlights, and academic background.
+- [Blog](https://djpardis.com/blog/): Essays on software, data, startups, and technology.
+- [Research](https://djpardis.com/research/): Talks, panels, podcasts, and academic papers.
+- [Contact](https://djpardis.com/contact/): Contact form.
+- [RSS feed](https://djpardis.com/atom.xml): Blog updates.
+
+## Profiles
+
+- [GitHub](https://github.com/djpardis)
+- [LinkedIn](https://www.linkedin.com/in/djpardis)
+- [Medium](https://medium.com/@djpardis)

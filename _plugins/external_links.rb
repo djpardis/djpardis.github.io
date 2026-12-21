@@ -1,8 +1,8 @@
 require 'nokogiri'
 
 Jekyll::Hooks.register [:pages, :posts], :post_render do |doc|
-  # Skip XML files like sitemap.xml and atom feeds
-  unless doc.url.end_with?('.xml') || doc.path.end_with?('.xml')
+  # Skip non-HTML files such as XML feeds, sitemaps, and plain-text files
+  unless doc.url.end_with?('.xml', '.txt') || doc.path.end_with?('.xml', '.txt')
     doc.output = process_external_links(doc.output)
   end
 end

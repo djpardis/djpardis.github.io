@@ -50,6 +50,7 @@
 
   <!-- RSS -->
   <link rel="alternate" type="application/rss+xml" title="RSS" href="/atom.xml">
+  <link rel="alternate" type="text/plain" title="LLM summary" href="{{ site.baseurl }}/llms.txt">
 
   <!-- External links script -->
   <script src="{{ site.baseurl }}/public/js/external-links.js"></script>
@@ -84,6 +85,7 @@
   <meta property="og:description" content="{% if page.layout == 'post' %}{% if page.description %}{{ page.description }}{% else %}{{ page.excerpt | strip_html | truncate: 160 }}{% endif %}{% elsif page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:locale" content="en_US">
   <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
   <meta property="og:image" content="{{ share_image_url }}">
   <meta property="og:image:secure_url" content="{{ share_image_url }}">
@@ -100,14 +102,44 @@
     "@context": "https://schema.org",
     "@type": "Person",
     "@id": "{{ site.url }}/#person",
-    "name": "{{ site.author.name }}",
-    "url": "{{ site.url }}",
+    "name": {{ site.author.name | jsonify }},
+    "url": {{ site.url | jsonify }},
     "image": {
       "@type": "ImageObject",
       "url": "{{ site.url }}/files/pics/pages/profile%20pic%203.jpg"
     },
-    "jobTitle": "CEO & Founder",
-    "description": "{{ site.description }}",
+    "jobTitle": "Founder & Engineer",
+    "description": {{ site.description | jsonify }},
+    "affiliation": [
+      {
+        "@type": "Organization",
+        "@id": "https://cuelabs.ca/#organization",
+        "name": "Cue Labs Inc.",
+        "url": "https://cuelabs.ca"
+      },
+      {
+        "@type": "Organization",
+        "name": "General Folders",
+        "url": "https://generalfolders.com"
+      }
+    ],
+    "owns": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://usecueport.com/#software",
+        "name": "Cueport",
+        "url": "https://usecueport.com",
+        "publisher": {
+          "@id": "https://cuelabs.ca/#organization"
+        }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "trail mix",
+        "url": "https://trailmix.tools",
+        "codeRepository": "https://github.com/djpardis/trailmix"
+      }
+    ],
     "sameAs": {{ site.social.links | jsonify }}
   }
   </script>
@@ -119,21 +151,21 @@
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "{{ page.title }}",
-    "description": "{{ post_desc | replace: '"', '\"' }}",
+    "headline": {{ page.title | jsonify }},
+    "description": {{ post_desc | jsonify }},
     "url": "{{ site.url }}{{ page.url }}",
-    "image": "{{ share_image_url }}",
+    "image": {{ share_image_url | jsonify }},
     "datePublished": "{{ page.date | date_to_xmlschema }}",
     "dateModified": "{{ page.date | date_to_xmlschema }}",
     "author": {
       "@type": "Person",
       "@id": "{{ site.url }}/#person",
-      "name": "{{ site.author.name }}"
+      "name": {{ site.author.name | jsonify }}
     },
     "publisher": {
       "@type": "Person",
       "@id": "{{ site.url }}/#person",
-      "name": "{{ site.author.name }}"
+      "name": {{ site.author.name | jsonify }}
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
@@ -148,25 +180,28 @@
       "publisher": {
         "@type": "Person",
         "@id": "{{ site.url }}/#person",
-        "name": "{{ site.author.name }}"
+        "name": {{ site.author.name | jsonify }}
       }
     },
     "articleSection": "Blog",
-    "keywords": "{{ page.keywords }}"
+    "keywords": {{ page.keywords | default: "" | jsonify }}
   }
   </script>
   {% endif %}
 
   <!-- WebPage schema for non-post pages -->
   {% if page.layout != 'post' %}
+  {% if page.canonical_url %}{% assign page_canonical_url = page.canonical_url %}{% else %}{% assign page_canonical_url = site.url | append: page.url %}{% endif %}
+  {% assign page_desc = page.description | default: site.description %}
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "@id": "{{ site.url }}{{ page.url }}",
-    "name": "{{ page_title_full }}",
-    "url": "{% if page.canonical_url %}{{ page.canonical_url }}{% else %}{{ site.url }}{{ page.url }}{% endif %}",
-    "description": "{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}",
+    "name": {{ page_title_full | jsonify }},
+    "url": {{ page_canonical_url | jsonify }},
+    "description": {{ page_desc | jsonify }},
+    "inLanguage": "en-US",
     "isPartOf": { "@type": "WebSite", "@id": "{{ site.url }}/#website" }
   }
   </script>
