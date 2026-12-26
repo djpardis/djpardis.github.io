@@ -2,8 +2,8 @@
 layout: page
 title: Pardis Noorzad
 permalink: /
-description: Pardis Noorzad is an engineer and researcher. She is the founder of General Folders and creator of Cueport (by Cue Labs Inc.).
-keywords: pardis noorzad, djpardis, cueport, cue labs, trail mix, general folders, data science, ceo founder, techstars, carbon health, twitter, data transfer, secure data sharing
+description: Pardis Noorzad is an engineer and researcher. She is the founder of General Folders.
+keywords: pardis noorzad, djpardis, general folders, data science, ceo founder, techstars, carbon health, twitter, data transfer, secure data sharing
 tags: [data, data science, management, technology, software, product, cloud infrastructure]
 canonical_url: https://djpardis.com/
 ---
@@ -11,15 +11,13 @@ canonical_url: https://djpardis.com/
 <h1 style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">Pardis Noorzad</h1>
 
 {% capture hero_text %}
-<p>🏠 I'm an engineer and a researcher. I created <a href="https://usecueport.com" target="_blank">Cueport</a> (by <a href="https://cuelabs.ca" target="_blank">Cue Labs Inc.</a>) and <a href="https://trailmix.tools" target="_blank">trail mix</a>. At <a href="https://generalfolders.com" target="_blank">General Folders</a>, I built an identity- and policy-aware transport layer for B2B data, replacing hacky SFTP, email, and ad-hoc pipelines. I led data at <a href="https://carbonhealth.com" target="_blank">Carbon Health</a> and <a href="https://twitter.com" target="_blank">Twitter</a> and shipped AI systems at <a href="https://paytm.com" target="_blank">Paytm</a>.</p>
+<p>🏠 I'm an engineer and a researcher. At <a href="https://generalfolders.com" target="_blank">General Folders</a>, I built an identity- and policy-aware transport layer for B2B data, replacing hacky SFTP, email, and ad-hoc pipelines. I led data at <a href="https://carbonhealth.com" target="_blank">Carbon Health</a> and <a href="https://twitter.com" target="_blank">Twitter</a> and shipped AI systems at <a href="https://paytm.com" target="_blank">Paytm</a>.</p>
 <p>✉️ <strong><a href="{{ site.baseurl }}/contact/">Send me a message</a></strong>.</p>
 {% endcapture %}
 {% include hero-with-text.html image="/files/pics/pages/profile%20pic%203.jpg" alt="Pardis Noorzad" content=hero_text %}
 
 <details class="collapsible-section" markdown="1" open>
 <summary><h3>Currently building</h3></summary>
-
-- **[Cueport](https://usecueport.com){:target="_blank"}** (by [Cue Labs Inc.](https://cuelabs.ca){:target="_blank"}): Local-first music prep and playback for Mac, [iPhone, and iPad](https://apps.apple.com/app/cueport/id6786568500){:target="_blank"}, with local audio analysis from [trail mix](https://trailmix.tools){:target="_blank"}
 
 - **[Open source projects](https://github.com/djpardis){:target="_blank"}** — Tools I use and maintain
 
