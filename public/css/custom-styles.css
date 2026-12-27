@@ -1507,6 +1507,20 @@ p:has(+ .collapsible-section) {
   align-items: baseline;
 }
 
+.collapsible-section summary:has(> h3) {
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero-container + .collapsible-section summary:has(> h3) {
+  margin-top: 0;
+}
+
+.collapsible-section summary > h3 {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
 .collapsible-section summary::-webkit-details-marker {
   display: none;
 }
