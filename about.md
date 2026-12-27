@@ -112,7 +112,7 @@ Evaluated [random graph models of social networks](/files/slides/modeling_the_fa
 Developed [sparse regression methods for high-dimensional classification](/files/slides/defense_slides.pdf){:target="_blank"} and [SPARROW](/files/papers/Noorzad2012a.pdf){:target="_blank"} for local regression. Published on [music genre recognition](/files/papers/SturmNoorzad2012.pdf){:target="_blank"} with Aalborg University and researched large-scale image classification at Sharif and IPM
 
 - **BSc in Software Engineering** at [University of Tehran](http://ece.ut.ac.ir/en){:target="_blank"} <br>
-Studied proof theory and automated theorem proving at a summer school at [CMU's Department of Philosophy](https://www.cmu.edu/dietrich/philosophy/){:target="_blank"}. Worked on formal verification of composed web services using constraint automata. Researched transfer learning in RL. Taught data structures and algorithms as a TA
+Attended a summer school on proof theory and automated theorem proving at [CMU's Department of Philosophy](https://www.cmu.edu/dietrich/philosophy/){:target="_blank"}. Worked on formal verification of composed web services using constraint automata. Studied transfer learning in RL. Taught data structures and algorithms as a TA
 
 </details>
 
