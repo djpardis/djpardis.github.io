@@ -89,16 +89,16 @@ canonical_url: https://djpardis.com/
 <summary><h3>Career highlights</h3></summary>
 
 - **Chief Data Officer** at [Carbon Health](https://carbonhealth.com){:target="_blank"} <br>
-Built the [data team](https://www.linkedin.com/posts/carbon-health_meet-pardis-noorzad-head-of-data-science-activity-6649426702302871552-DnLa/){:target="_blank"}, architected the company-wide data platform, and shipped an [explainable decision support system](https://www.youtube.com/watch?v=CQHwLWMQFDk){:target="_blank"}
+Built the [data team](https://www.linkedin.com/posts/carbon-health_meet-pardis-noorzad-head-of-data-science-activity-6649426702302871552-DnLa/){:target="_blank"}, architected the company-wide data platform, and shipped an [explainable decision support system](https://www.youtube.com/watch?v=CQHwLWMQFDk){:target="_blank"}.
 
 - **Data Science Manager** at [Twitter](https://twitter.com){:target="_blank"} <br>
-Built a [Product Data Science](https://medium.com/@djpardis/models-for-integrating-data-science-teams-within-organizations-7c5afa032ebd){:target="_blank"} team across SF and NYC and shipped features and A/B tests across Search, Trends, and Recommendations. Won [#Hackweek](https://x.com/jadeloyzaga/status/1142237141495189504){:target="_blank"} and [#TweetTank](https://x.com/djpardis/status/1089036783050842113){:target="_blank"}
+Built a [Product Data Science](https://medium.com/@djpardis/models-for-integrating-data-science-teams-within-organizations-7c5afa032ebd){:target="_blank"} team across SF and NYC and shipped features and A/B tests across Search, Trends, and Recommendations. Won [#Hackweek](https://x.com/jadeloyzaga/status/1142237141495189504){:target="_blank"} and [#TweetTank](https://x.com/djpardis/status/1089036783050842113){:target="_blank"}.
 
 - **ML Engineer** at [Paytm](https://paytm.com){:target="_blank"} <br>
-Shipped the first autonomous fraud detection system for 100M+ users
+Shipped the first autonomous fraud detection system for 100M+ users.
 
 - **Data Scientist** at [Rubikloud](https://www.linkedin.com/company/rubikloud-technologies/){:target="_blank"} <br>
-Joined as the first data and engineering hire, shipping promotion optimization, anomaly detection, trend detection, and recommendation systems
+Joined as the first data and engineering hire, shipping promotion optimization, anomaly detection, trend detection, and recommendation systems.
 
 </details>
 
@@ -106,13 +106,13 @@ Joined as the first data and engineering hire, shipping promotion optimization, 
 <summary><h3>Academic background</h3></summary>
 
 - **MSc in Applied Mathematics** at [Ryerson University](https://www.torontomu.ca/graphs-group/join-us/){:target="_blank"} <br>
-Evaluated [random graph models of social networks](/files/slides/modeling_the_facebook_social_network.pdf){:target="_blank"} on Facebook100 using graphlet counts. Taught discrete math, automata theory, linear algebra, and calculus as a TA
+Evaluated [random graph models of social networks](/files/slides/modeling_the_facebook_social_network.pdf){:target="_blank"} on Facebook100 using graphlet counts. Taught discrete math, automata theory, linear algebra, and calculus as a TA.
 
 - **MSc in Artificial Intelligence** at [Amirkabir University of Technology](http://aut.ac.ir/){:target="_blank"} <br>
-Developed [sparse regression methods for high-dimensional classification](/files/slides/defense_slides.pdf){:target="_blank"} and [SPARROW](/files/papers/Noorzad2012a.pdf){:target="_blank"} for local regression. Published on [music genre recognition](/files/papers/SturmNoorzad2012.pdf){:target="_blank"} with Aalborg University and researched large-scale image classification at Sharif and IPM
+Developed [sparse regression methods for high-dimensional classification](/files/slides/defense_slides.pdf){:target="_blank"} and [SPARROW](/files/papers/Noorzad2012a.pdf){:target="_blank"} for local regression. Published on [music genre recognition](/files/papers/SturmNoorzad2012.pdf){:target="_blank"} with Aalborg University and researched large-scale image classification at Sharif and IPM.
 
 - **BSc in Software Engineering** at [University of Tehran](http://ece.ut.ac.ir/en){:target="_blank"} <br>
-Attended a summer school on proof theory and automated theorem proving at [CMU's Department of Philosophy](https://www.cmu.edu/dietrich/philosophy/){:target="_blank"}. Worked on formal verification of composed web services using constraint automata. Studied transfer learning in RL. Taught data structures and algorithms as a TA
+Attended a summer school on proof theory and automated theorem proving at [CMU's Department of Philosophy](https://www.cmu.edu/dietrich/philosophy/){:target="_blank"}. Worked on formal verification of composed web services using constraint automata. Studied transfer learning in RL. Taught data structures and algorithms as a TA.
 
 </details>
 
